@@ -354,6 +354,7 @@ void main() {
       ProviderScope(
         overrides: [
           sharedPrefsProvider.overrideWithValue(prefs),
+          pushServerUrlProvider.overrideWithValue(''),
           accountProvider.overrideWith((_) => Stream.value(SignedIn.account)),
         ],
         child: const MaterialApp(home: NotificationsScreen()),

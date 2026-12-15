@@ -5,7 +5,7 @@ import '../../settings/data/app_settings.dart';
 /// Address of the Cloudflare Worker in `push-server/` that sends friend
 /// notifications, e.g. 'https://quran-pen-push.NAME.workers.dev'. While it is
 /// empty their switches are hidden and no device is registered.
-const kPushServerUrl = '';
+const kPushServerUrl = 'https://quran-pen-push.alaaeddin785.workers.dev';
 
 final pushServerUrlProvider = Provider<String>((ref) => kPushServerUrl);
 
