@@ -4,7 +4,7 @@
 
 Quran Pen ("the app") is a Quran reader for Android that lets you write, highlight and draw on the pages of the Madinah Mushaf. This policy explains what information the app uses and what it does not.
 
-**Contact:** [YOUR EMAIL ADDRESS]
+**Contact:** info@qabastek.com
 
 ## 1. Summary
 
