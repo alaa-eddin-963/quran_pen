@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "quran-pen-70486",
+          "appId": "1:403935354585:android:85470cfcf9cd0b63ece8c8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "quran-pen-70486",
+          "configurations": {
+            "android": "1:403935354585:android:85470cfcf9cd0b63ece8c8"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

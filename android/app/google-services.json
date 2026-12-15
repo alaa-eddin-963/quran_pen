@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "403935354585",
+    "project_id": "quran-pen-70486",
+    "storage_bucket": "quran-pen-70486.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403935354585:android:85470cfcf9cd0b63ece8c8",
+        "android_client_info": {
+          "package_name": "com.quranpen.quran_pen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "403935354585-vtk67aslmag0kr83162mv6fr2ne6lu70.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quranpen.quran_pen",
+            "certificate_hash": "de9de8df01aa78188c2f070c90f58a5f39e76e4a"
+          }
+        },
+        {
+          "client_id": "403935354585-bv0rgm742aj43dpplc2mpphaolsqm2p3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX70WV955YBakv7-morLsY7CAJjuF0iLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "403935354585-bv0rgm742aj43dpplc2mpphaolsqm2p3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
