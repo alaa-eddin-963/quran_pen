@@ -46,3 +46,9 @@ app.*.map.json
 
 # Original King Fahd Complex download (source for tool/convert_mushaf.py)
 /mushaf_source/
+
+# Signing keys: never commit these.
+*.jks
+*.keystore
+key.properties
+*.jks.*
